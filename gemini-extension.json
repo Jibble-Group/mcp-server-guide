@@ -1,0 +1,11 @@
+{
+  "name": "jibble",
+  "version": "1.0.0",
+  "description": "Track time, review timesheets and manage time off, projects and schedules in your Jibble organization.",
+  "mcpServers": {
+    "jibble": {
+      "url": "https://mcp.jibble.io",
+      "type": "http"
+    }
+  }
+}
